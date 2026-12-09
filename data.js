@@ -15,7 +15,7 @@ const SITE = {
   notice: {
     show: true,
     title: "Platinum Jubilee Celebration",
-    text: "Saturday, 12 December 2026 · 10 AM. Everyone is welcome.",
+    text: "Saturday, 12 December 2026 · 10 AM",
     eventDate: "2026-12-12T10:00:00+05:30",
   },
 
@@ -47,9 +47,6 @@ const SITE = {
   ],
 
   // FOUNDERS: [name, line, photo]
-  // Painting of the two founders made for the film
-  foundersPainting: "img/book/chars.jpg",
-
   founders: [
     ["Late Harka Singh Limbu", "(Ekhaten Limbu) · Brought the teacher from Shillong", "img/people/harka.jpg"],
     ["Late Motilal Tamang", "First teacher · 1949–1980", "img/people/motilal.jpg"],
