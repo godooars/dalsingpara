@@ -43,7 +43,13 @@ h2{font-size:clamp(2.3rem,11vw,3.2rem);text-transform:uppercase}
 .stars{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-weight:700;font-size:.85rem;color:var(--forest)}
 .stars b{font-weight:900}
 .heroImg{position:relative;margin-top:22px;border-radius:20px;overflow:hidden;border:4px solid var(--forest);aspect-ratio:4/3}
-.heroImg img{width:100%;height:100%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
+.heroImg .sl{position:absolute;inset:0;opacity:0;transition:opacity 1.2s}
+.heroImg .sl.on{opacity:1}
+.heroImg .sl img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;animation:kb 12s ease-in-out infinite alternate}
+.heroImg .cap{position:absolute;left:10px;bottom:10px;right:110px;background:#0f3b2ae0;color:var(--cream);font-weight:800;font-size:.78rem;padding:6px 12px;border-radius:12px;line-height:1.3}
+.heroImg .hd{position:absolute;right:12px;bottom:14px;display:flex;gap:4px}
+.heroImg .hd i{width:6px;height:6px;border-radius:9px;background:#fff8;transition:.3s}.heroImg .hd i.on{width:18px;background:var(--kiwi)}
+.sticker{z-index:2}
 @keyframes kb{to{transform:scale(1.12)}}
 .sticker{position:absolute;right:12px;top:12px;width:92px;height:92px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;text-align:center;font-weight:900;font-size:.8rem;line-height:1.05;transform:rotate(12deg);box-shadow:0 8px 20px #0005;animation:bob 3s ease-in-out infinite}
 .sticker b{display:block;font-size:1.5rem}
@@ -177,7 +183,29 @@ footer .script{font-size:1.6rem;color:var(--pink);display:block}
 #nav a.on{background:var(--kiwi);color:var(--forest)}
 #nav svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 
-#lb{position:fixed;inset:0;z-index:40;background:#0f3b2af2;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+/* full-screen sheet */
+#sheet{position:fixed;inset:0;z-index:30;background:#0f3b2a99;display:none}
+#sheet.on{display:block}
+.sh{position:absolute;left:0;right:0;bottom:0;top:max(28px,env(safe-area-inset-top));max-width:560px;margin:0 auto;background:var(--cream);border-radius:28px 28px 0 0;display:flex;flex-direction:column;animation:up .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(100%)}}
+.sh header{display:flex;align-items:center;gap:12px;padding:16px 16px 12px 20px;border-bottom:1px solid #0f3b2a1a}
+.sh header h3{flex:1;font-size:1.35rem;text-transform:uppercase}
+.sh header button{width:44px;height:44px;border-radius:50%;border:0;background:var(--forest);color:var(--kiwi);font-size:1.1rem;font-weight:900;cursor:pointer;flex:none}
+.shb{overflow-y:auto;padding:18px 20px 40px;-webkit-overflow-scrolling:touch;font-size:1.02rem;line-height:1.65}
+.shb h4{font-weight:900;font-size:1.2rem;text-transform:uppercase;margin:26px 0 8px;line-height:1.1;display:flex;gap:10px;align-items:baseline}
+.shb h4 span{flex:none;background:var(--kiwi);color:var(--forest);border-radius:99px;font-size:.75rem;padding:3px 9px}
+.shb p{margin:0 0 12px;color:#21463a}
+.shb .big{width:100%;border-radius:18px;margin-bottom:14px;border:3px solid var(--forest)}
+.shb .yrp{display:inline-block;background:var(--pink);color:#fff;font-weight:900;border-radius:99px;padding:4px 12px;margin-bottom:8px}
+.shb .t2{font-size:1.7rem;font-weight:900;text-transform:uppercase;line-height:1;margin-bottom:10px}
+.shb .gal{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.shb .gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;cursor:zoom-in}
+.more{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;border:0;border-radius:99px;background:var(--kiwi);color:var(--forest);font:900 1rem "Inter Tight",sans-serif;cursor:pointer;margin-top:14px}
+.story .more{width:calc(100% - 40px);margin:16px 20px 0}
+.founders .more{background:var(--white);color:var(--pink)}
+.card,.fc{cursor:pointer}
+.card .tap{display:inline-block;margin-top:10px;font-weight:900;font-size:.85rem;color:var(--pink)}
+#lb{position:fixed;inset:0;z-index:50;background:#0f3b2af2;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
 #lb.on{display:flex}
 #lb img{max-width:100%;max-height:78vh;border-radius:16px}
 #lb p{color:var(--cream);margin:12px 0 0;font-weight:700}
@@ -197,7 +225,7 @@ footer .script{font-size:1.6rem;color:var(--pink);display:block}
   <div class="name" id="name"></div>
   <div class="hi" id="hindi"></div>
   <div class="stars"><span><b>1949</b> first lessons</span><span><b>1951</b> govt. approved</span></div>
-  <div class="heroImg"><img id="heroImg" alt="Dalsingpara village"><div class="sticker"><div>JUBILEE<b>12</b>DEC</div></div></div>
+  <div class="heroImg" id="heroImg"><div class="sticker"><div>JUBILEE<b>12</b>DEC</div></div></div>
 </section>
 
 <section class="sec event rv" id="notice"></section>
@@ -214,6 +242,7 @@ footer .script{font-size:1.6rem;color:var(--pink);display:block}
   <div class="head"><span class="pill">Our story</span><h2>How it <span class="script">began</span></h2><p class="sub" style="color:#cfe0d4">Swipe through 75 years, one chapter at a time.</p></div>
   <div class="track" id="track"></div>
   <div class="ctrl"><div class="dots" id="dots"></div><div class="btnr"><button aria-label="Previous" id="prev">←</button><button aria-label="Next" id="next">→</button></div></div>
+  <button class="more" data-open="story">Read the full story →</button>
 </section>
 
 <section class="sec founders rv" id="founders">
@@ -226,6 +255,7 @@ footer .script{font-size:1.6rem;color:var(--pink);display:block}
   <div class="tlist" id="teach"></div>
   <div class="lbl">They also helped</div>
   <div class="chips" id="names"></div>
+  <button class="more" data-open="founders">Read about our founders →</button>
 </section>
 
 <section class="sec photos rv" id="photos">
@@ -258,22 +288,23 @@ footer .script{font-size:1.6rem;color:var(--pink);display:block}
 
 <nav id="nav">
   <a href="#home" class="on"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg>Home</a>
-  <a href="#story"><svg viewBox="0 0 24 24"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/></svg>Story</a>
-  <a href="#founders"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-6 6.5-6s6 2.5 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.6 0 4.3 2 4.5 5"/></svg>Founders</a>
-  <a href="#photos"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>Photos</a>
-  <a href="#visit"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Visit</a>
+  <a href="#story" data-open="story"><svg viewBox="0 0 24 24"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/></svg>Story</a>
+  <a href="#founders" data-open="founders"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-6 6.5-6s6 2.5 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c2.6 0 4.3 2 4.5 5"/></svg>Founders</a>
+  <a href="#photos" data-open="photos"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3"/><circle cx="12" cy="12.5" r="3.5"/><path d="M8 5l1.5-2h5L16 5"/></svg>Photos</a>
+  <a href="#visit" data-open="visit"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Visit</a>
 </nav>
 
+<div id="sheet"><div class="sh"><header><h3 id="shT"></h3><button aria-label="Close" id="shX">✕</button></header><div class="shb" id="shB"></div></div></div>
 <div id="lb"><button class="x" aria-label="Close">✕</button><img alt=""><p></p><button class="pv" aria-label="Previous">←</button><button class="nx" aria-label="Next">→</button></div>
 
-<script src="data.js?v=20261209e"></script>
+<script src="data.js?v=20261209f"></script>
 <script>
 {
 const S=SITE,$=id=>document.getElementById(id),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ico=p=>'<span class="ic"><svg viewBox="0 0 24 24">'+p+'</svg></span>';
 const I={cal:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',pin:'<path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/>'};
 
-$('name').textContent=S.name;$('hindi').textContent=S.hindi;$('heroImg').src=S.heroImage;
+$('name').textContent=S.name;$('hindi').textContent=S.hindi;{const hs=S.heroSlides||[],box=$('heroImg');box.insertAdjacentHTML('afterbegin',hs.map((x,i)=>'<div class="sl'+(i?'':' on')+'"><img src="'+esc(x[0])+'" alt="'+esc(x[1])+'"'+(i?' loading="lazy"':'')+'></div>').join('')+'<div class="cap" id="hcap"></div><div class="hd">'+hs.map((x,i)=>'<i'+(i?'':' class="on"')+'></i>').join('')+'</div>');let k=0;const sl=[...box.querySelectorAll('.sl')],dd=[...box.querySelectorAll('.hd i')];$('hcap').textContent=hs[0]?hs[0][1]:'';if(hs.length>1)setInterval(()=>{sl[k].classList.remove('on');dd[k].classList.remove('on');k=(k+1)%sl.length;sl[k].classList.add('on');dd[k].classList.add('on');$('hcap').textContent=hs[k][1]},4500)}
 
 // event card + countdown
 const N=S.notice;
@@ -296,7 +327,7 @@ $('feats').innerHTML=[['Free books','For every child'],['Uniforms','Two sets a y
 
 // story carousel
 const tr=$('track');
-tr.innerHTML=S.story.map((c,i)=>'<article class="card"><div class="im"><img loading="lazy" src="'+esc(c[3])+'" alt="'+esc(c[1])+'"><span class="yr">'+esc(c[0])+'</span><span class="no">'+(i+1)+'/'+S.story.length+'</span></div><div class="tx"><h3>'+esc(c[1])+'</h3><p>'+esc(c[2])+'</p></div></article>').join('');
+tr.innerHTML=S.story.map((c,i)=>'<article class="card" data-ch="'+i+'"><div class="im"><img loading="lazy" src="'+esc(c[3])+'" alt="'+esc(c[1])+'"><span class="yr">'+esc(c[0])+'</span><span class="no">'+(i+1)+'/'+S.story.length+'</span></div><div class="tx"><h3>'+esc(c[1])+'</h3><p>'+esc(c[2])+'</p><span class="tap">Tap to read more →</span></div></article>').join('');
 $('dots').innerHTML=S.story.map(()=>'<i></i>').join('');
 const cards=[...tr.children],dots=[...$('dots').children];let ci=0;
 const setDot=()=>{const x=tr.scrollLeft+tr.clientWidth/2;ci=cards.reduce((b,c,i)=>Math.abs(c.offsetLeft+c.offsetWidth/2-x)<Math.abs(cards[b].offsetLeft+cards[b].offsetWidth/2-x)?i:b,0);dots.forEach((d,i)=>d.classList.toggle('on',i===ci))};
@@ -305,7 +336,7 @@ const go=i=>{i=Math.max(0,Math.min(cards.length-1,i));tr.scrollTo({left:cards[i]
 $('prev').onclick=()=>go(ci-1);$('next').onclick=()=>go(ci+1);
 
 // founders
-const fc=(img,b,s)=>'<div class="fc"><img loading="lazy" src="'+esc(img)+'" alt="'+esc(b)+'"><b>'+esc(b)+'</b>'+(s?'<span>'+esc(s)+'</span>':'')+'</div>';
+const fc=(img,b,s)=>'<div class="fc" data-f="'+esc(b)+'"><img loading="lazy" src="'+esc(img)+'" alt="'+esc(b)+'"><b>'+esc(b)+'</b>'+(s?'<span>'+esc(s)+'</span>':'')+'</div>';
 $('duo').innerHTML=S.founders.map(f=>fc(f[2],f[0],f[1])).join('');
 $('trio').innerHTML=S.founderMembers.map(f=>fc(f[1],f[0],'')).join('');
 $('teach').innerHTML=S.firstTeachers.map(t=>'<div>'+esc(t[0])+'<span>'+esc(t[1])+'</span></div>').join('');
@@ -341,6 +372,35 @@ if(S.whatsapp)c+='<a class="cta wa" href="https://wa.me/'+esc(S.whatsapp)+'">'+s
 if(S.phone)c+='<a class="cta ph" href="tel:+'+esc(S.phone)+'">'+svg.ph+'Call the school</a>';
 $('cbox').innerHTML=c;
 $('foot').textContent=S.name;$('credit').textContent=S.credit;
+
+
+// ---------- full-screen pages ----------
+const sh=$('sheet'),shB=$('shB');
+const openSheet=(title,html)=>{$('shT').textContent=title;shB.innerHTML=html;shB.scrollTop=0;sh.classList.add('on');document.body.style.overflow='hidden';if(!history.state||!history.state.sheet)history.pushState({sheet:1},'')};
+const closeSheet=()=>{sh.classList.remove('on');document.body.style.overflow=''};
+$('shX').onclick=()=>history.state&&history.state.sheet?history.back():closeSheet();
+sh.addEventListener('click',e=>{if(e.target===sh)$('shX').onclick()});
+addEventListener('popstate',closeSheet);
+const P=t=>'<p>'+esc(t)+'</p>';
+const pages={
+  story:()=>openSheet('Our full story',S.fullStory.map((s,i)=>'<h4><span>'+(i+1)+'</span>'+esc(s[0])+'</h4>'+s[1].map(P).join('')).join('')),
+  founders:()=>openSheet('Our founders',S.founders.map(f=>'<img class="big" src="'+esc(f[2])+'" alt=""><div class="t2">'+esc(f[0])+'</div>'+P((S.founderDetails||{})[f[0]]||f[1])).join('<br>')+
+    '<h4>Founder members</h4>'+P(S.founderMembers.map(f=>f[0]).join(', ')+'.')+
+    '<h4>The first teachers, 1951</h4>'+S.firstTeachers.map(t=>P(t[0]+' · '+t[1])).join('')+
+    '<h4>They also helped</h4>'+P('Influential people and garden staff backed the school: munshis, peons, clerks, a compounder, teachers and traders. Among them (all now late): '+S.supporters.join(', ')+'.')),
+  photos:()=>openSheet('Photos','<h4>Today</h4><div class="gal">'+S.photosToday.map((p,i)=>'<img loading="lazy" data-g="t'+i+'" src="'+esc(p[0])+'" alt="'+esc(p[1])+'">').join('')+'</div><h4>Old memories</h4><div class="gal">'+S.photosOld.map((p,i)=>'<img loading="lazy" data-g="o'+i+'" src="'+esc(p[0])+'" alt="'+esc(p[1])+'">').join('')+'</div>'),
+  visit:()=>{const q=encodeURIComponent(S.mapSearch),u=S.mapLink||'https://www.google.com/maps/search/?api=1&query='+q;
+    openSheet('Visit & contact','<div class="t2">'+esc(S.name)+'</div>'+P(S.place)+(N.show?'<h4>Next event</h4>'+P(N.title+': '+N.text):'')+'<h4>Find us</h4><a class="cta main" href="'+esc(u)+'" target="_blank" rel="noopener">Open in Google Maps</a>'+
+    (S.whatsapp?'<a class="cta wa" href="https://wa.me/'+esc(S.whatsapp)+'">WhatsApp us</a>':'')+(S.phone?'<a class="cta ph" href="tel:+'+esc(S.phone)+'">Call the school</a>':'')+
+    '<h4>Head teacher</h4>'+P('Shri Rajesh Jha'))}
+};
+document.addEventListener('click',e=>{
+  const o=e.target.closest('[data-open]');if(o){e.preventDefault();pages[o.dataset.open]();return}
+  const c=e.target.closest('[data-ch]');if(c){const x=S.story[+c.dataset.ch];openSheet('Chapter '+(+c.dataset.ch+1),'<img class="big" src="'+esc(x[3])+'" alt=""><span class="yrp">'+esc(x[0])+'</span><div class="t2">'+esc(x[1])+'</div>'+P(x[2])+'<button class="more" data-open="story">Read the full story →</button>');return}
+  const f=e.target.closest('[data-f]');if(f){const name=f.dataset.f,fo=S.founders.find(x=>x[0]===name),fm=S.founderMembers.find(x=>x[0]===name);
+    openSheet('Founder','<img class="big" src="'+esc(fo?fo[2]:fm[1])+'" alt=""><div class="t2">'+esc(name)+'</div>'+P((S.founderDetails||{})[name]||(fo?fo[1]:'A founder member of the school. Remembered with gratitude.'))+'<button class="more" data-open="founders">All founders →</button>');return}
+  const g=e.target.closest('[data-g]');if(g){list=g.dataset.g[0]==='o'?S.photosOld:S.photosToday;show(+g.dataset.g.slice(1));}
+});
 
 // reveal, count-up, nav
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
