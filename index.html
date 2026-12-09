@@ -2,94 +2,331 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dalsingpara T.G. Primary School</title>
-<meta name="claude:search" content="A mobile information page for a village primary school, reached by scanning a QR code. Visitors read a notice, a short history timeline, view photo galleries, the school film, a map and contact buttons. Green and gold school-crest style with sticky section buttons.">
-<meta name="description" content="Dalsingpara T.G. Primary School, Kalchini, Alipurduar. About, history, photos, location and contact.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dalsingpara T.G. Primary School · 75 Years</title>
+<meta name="description" content="Dalsingpara T.G. Primary School, Kalchini, Alipurduar. 75 years of learning, 1951–2026. Our story, founders, photos and how to reach us.">
+<meta property="og:title" content="Dalsingpara T.G. Primary School · 75 Years">
+<meta property="og:image" content="img/story/s13_bigger_school.jpg">
+<meta name="theme-color" content="#0b2c20">
 <link rel="icon" href="img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Mukta:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{--g:#1f5132;--gd:#163c25;--gold:#c99a2e;--cream:#fbf7ee;--ink:#22261f;--mut:#5d6458}
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
-header{background:linear-gradient(160deg,var(--g),var(--gd));color:#fff;text-align:center;padding:26px 16px 22px}
-header img{width:112px;height:112px;border-radius:50%;background:#fff;border:3px solid var(--gold);object-fit:cover}
-h1{font-size:1.45rem;margin:12px 0 2px;line-height:1.25}
-.tag{color:#f1dca4;font-size:.95rem;margin:0}
-.place{font-size:.82rem;opacity:.85;margin:6px 0 0}
-nav{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 6px #0002;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:8px}
-nav a{display:block;text-align:center;padding:10px 4px;border-radius:10px;background:#eef3ec;color:var(--g);font-weight:600;font-size:.9rem;text-decoration:none}
-nav a.wa{background:#25d366;color:#fff}
-main{max-width:720px;margin:0 auto;padding:6px 14px 30px}
-section{background:#fff;border-radius:14px;padding:16px;margin:14px 0;box-shadow:0 1px 3px #0001;scroll-margin-top:120px}
-h2{font-size:1.15rem;color:var(--g);margin:0 0 10px;border-left:4px solid var(--gold);padding-left:8px}
-h3{font-size:.95rem;margin:16px 0 8px;color:var(--mut)}
-.notice{background:#fff6dc;border:2px solid var(--gold)}
-.notice b{display:block;font-size:1.05rem;color:#7a5a10}
-.tl{list-style:none;margin:0;padding:0}
-.tl li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid #eee}
-.tl li:last-child{border:0}
-.tl span{flex:0 0 52px;font-weight:700;color:var(--g)}
-figure{margin:12px 0 0}
-figure img{width:100%;border-radius:10px}
-figcaption{font-size:.85rem;color:var(--mut);margin-top:4px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
-.grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;cursor:pointer}
-.vid{position:relative;padding-top:56.25%}
-.vid iframe,.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:10px}
-.map{position:relative;padding-top:70%}
-.btn{display:inline-block;margin:10px 8px 0 0;padding:10px 16px;border-radius:10px;background:var(--g);color:#fff;text-decoration:none;font-weight:600}
-.btn.wa{background:#25d366}
-.mut{color:var(--mut);font-size:.9rem}
-footer{text-align:center;color:var(--mut);font-size:.8rem;padding:10px 0 30px}
-#lb{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;z-index:9;flex-direction:column;padding:12px}
-#lb img{max-width:100%;max-height:85vh;border-radius:6px}
-#lb p{color:#fff;font-size:.9rem}
+:root{--g:#0f3b2a;--gd:#0b2c20;--gold:#d4a640;--gl:#f3d488;--paper:#f6efe1;--ink:#1f1b14;--mut:#6b6352;--line:#e3d7bd}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font:17px/1.65 Mukta,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.band{padding:clamp(56px,9vw,110px) 0}
+.kick{font-family:Caveat,cursive;color:var(--gold);font-size:1.6rem;line-height:1;margin-bottom:6px}
+h2{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;color:var(--g)}
+.lead{font-size:1.15rem;color:var(--mut);max-width:62ch}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+
+/* top bar */
+#bar{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:10px;padding:10px 16px;padding-top:max(10px,env(safe-area-inset-top));background:#0b2c20e6;backdrop-filter:blur(10px);color:#fff;transform:translateY(-110%);transition:transform .4s}
+#bar.on{transform:none}
+#bar img{width:36px;height:36px;border-radius:50%;border:2px solid var(--gold)}
+#bar b{font-family:Fraunces,serif;font-weight:600;font-size:1rem;line-height:1.1}
+#bar small{display:block;color:var(--gl);font-weight:400;font-size:.75rem}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;isolation:isolate}
+.hero .bg{position:absolute;inset:-4%;background:center/cover no-repeat;z-index:-2;animation:kb 26s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 40%,#0b2c2033,#0b2c20cc 70%),linear-gradient(#0b2c2000 40%,#0b2c20 98%)}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-2%,1%)}}
+.hero-in{padding:90px 20px 150px}
+.logo{width:150px;height:150px;margin:0 auto;border-radius:50%;background:#fff;padding:5px;box-shadow:0 0 0 3px var(--gold),0 0 50px #f3d48888;animation:glow 3s ease-in-out infinite alternate}
+.logo img{border-radius:50%}
+@keyframes glow{to{box-shadow:0 0 0 3px var(--gold),0 0 80px #f3d488cc}}
+.big75{font-family:Fraunces,serif;font-weight:800;font-size:clamp(6rem,26vw,11rem);line-height:.9;margin-top:14px;background:linear-gradient(100deg,#b8862b 20%,#fff1c4 45%,#d4a640 60%,#b8862b 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{from{background-position:120% 0}to{background-position:-120% 0}}
+.yrs{letter-spacing:.3em;font-size:.85rem;color:var(--gl);margin-top:4px}
+.hero h1{font-size:clamp(1.9rem,6.5vw,3.4rem);font-weight:800;margin-top:16px}
+.hi{font-size:1.25rem;color:var(--gl);margin-top:6px}
+.place{font-size:.92rem;opacity:.85;margin-top:6px}
+.cue{position:absolute;bottom:26px;left:50%;translate:-50% 0;width:26px;height:42px;border:2px solid #fff9;border-radius:14px}
+.cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:dot 1.6s infinite}
+@keyframes dot{to{transform:translateY(14px);opacity:0}}
+
+/* notice */
+.notice{position:relative;z-index:3;margin:-110px auto 0;max-width:640px;background:#fffaf0;border-radius:22px;padding:22px;box-shadow:0 20px 50px #0b2c2040;border:1px solid var(--line);text-align:center}
+.notice .tag{display:inline-block;background:var(--g);color:var(--gl);font-size:.8rem;padding:3px 12px;border-radius:99px;letter-spacing:.05em}
+.notice h3{font-size:1.5rem;color:var(--g);margin:10px 0 2px}
+.notice p{margin:0;color:var(--mut)}
+.cd{display:flex;justify-content:center;gap:10px;margin-top:14px}
+.cd div{background:var(--g);color:#fff;border-radius:14px;min-width:68px;padding:8px 6px}
+.cd b{display:block;font-family:Fraunces,serif;font-size:1.8rem;line-height:1.1;color:var(--gl)}
+.cd small{font-size:.72rem;opacity:.85;text-transform:uppercase;letter-spacing:.08em}
+
+/* intro */
+.intro p.lead{font-size:1.25rem;color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
+.stats div{border-top:3px solid var(--gold);padding-top:10px}
+.stats b{display:block;font-family:Fraunces,serif;font-size:clamp(1.8rem,7vw,2.8rem);color:var(--g);line-height:1}
+.stats span{font-size:.9rem;color:var(--mut)}
+
+/* story */
+.story{background:var(--gd);color:#efe6d2;position:relative}
+.story h2{color:#fff}.story .lead{color:#cdbf9f}
+.chap{position:relative;margin-top:70px;display:grid;gap:0}
+.pic{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px #0008;aspect-ratio:16/9}
+.pic img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.chap.in .pic img{transform:scale(1.02)}
+.card{position:relative;margin:-50px 14px 0;background:#fffaf0;color:var(--ink);border-radius:16px;padding:22px 20px;box-shadow:0 14px 40px #0006}
+.yr{font-family:Fraunces,serif;font-weight:800;font-size:2.6rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--gold)}
+.card h3{font-size:1.55rem;color:var(--g);margin:6px 0 8px}
+.card p{margin:0}
+.num{position:absolute;top:14px;left:14px;background:#0b2c20cc;color:var(--gl);font-size:.8rem;padding:2px 10px;border-radius:99px;backdrop-filter:blur(4px)}
+@media(min-width:860px){
+ .chap{grid-template-columns:1.35fr 1fr;align-items:center}
+ .card{margin:0 0 0 -70px}
+ .chap:nth-child(even){grid-template-columns:1fr 1.35fr}
+ .chap:nth-child(even) .pic{order:2}
+ .chap:nth-child(even) .card{margin:0 -70px 0 0;z-index:2}
+}
+
+/* founders */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,4vw,40px);margin-top:40px}
+.pol{background:#fff;padding:10px 10px 16px;border-radius:4px;box-shadow:0 14px 30px #3a2a0a33;transition:transform .5s}
+.pol img{aspect-ratio:1;object-fit:cover;filter:sepia(.25)}
+.pol:nth-child(odd){rotate:-2.5deg}.pol:nth-child(even){rotate:2deg}
+.pol:hover{transform:scale(1.03) rotate(0)}
+.pol b{display:block;font-family:Fraunces,serif;font-size:clamp(1rem,3.6vw,1.35rem);color:var(--g);margin-top:10px;line-height:1.2}
+.pol span{display:block;font-size:.85rem;color:var(--mut);line-height:1.35;margin-top:4px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,3vw,30px);margin-top:26px}
+.trio .pol b{font-size:clamp(.8rem,2.8vw,1.05rem)}
+h3.sub{font-size:1.5rem;color:var(--g);margin-top:56px}
+.names{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.names span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:5px 14px;font-size:.95rem}
+.teach{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:14px}
+.teach div{background:#fff;border-left:4px solid var(--gold);border-radius:10px;padding:12px 14px}
+.teach b{display:block;font-family:Fraunces,serif;color:var(--g)}
+.teach span{color:var(--mut);font-size:.9rem}
+
+/* today */
+.today{background:#efe5cf}
+.swipe{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 16px;margin:26px -20px 0;scrollbar-width:none}
+.swipe::-webkit-scrollbar{display:none}
+.swipe figure{flex:0 0 min(84%,520px);margin:0;scroll-snap-align:center;cursor:zoom-in}
+.swipe img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;box-shadow:0 10px 24px #0002}
+.swipe figcaption{font-size:.9rem;color:var(--mut);margin-top:6px}
+.arrows{display:flex;gap:8px;justify-content:flex-end}
+.arrows button{width:44px;height:44px;border-radius:50%;border:0;background:var(--g);color:#fff;font-size:1.2rem;cursor:pointer}
+
+/* old */
+.olds{columns:3 150px;column-gap:10px;margin-top:26px}
+.olds img{width:100%;margin-bottom:10px;border-radius:8px;filter:sepia(.6) contrast(.95);transition:filter 1.2s;cursor:zoom-in;break-inside:avoid}
+.olds img.in,.olds img:hover{filter:none}
+
+/* memory */
+.mem{background:#14110c;color:#e9dfc8;text-align:center}
+.mem h2{color:#fff}
+.flame{width:18px;height:34px;margin:0 auto 18px;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#fff6c9,#f7b733 45%,#e2581f 75%,transparent 76%);box-shadow:0 0 40px 14px #f7b73355;animation:fl 1.8s ease-in-out infinite alternate;transform-origin:50% 100%}
+@keyframes fl{0%{transform:scale(1) rotate(-2deg)}50%{transform:scale(1.06,.94) rotate(2deg)}100%{transform:scale(.97,1.05) rotate(-1deg)}}
+.memlist{display:grid;gap:18px;margin-top:30px}
+.memlist b{display:block;font-family:Fraunces,serif;font-size:1.4rem;color:var(--gl)}
+.memlist span{opacity:.75}
+
+/* visit */
+.vid{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;margin-top:20px;background:#000}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.soon{margin-top:20px;border-radius:16px;overflow:hidden;position:relative}
+.soon img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:brightness(.55)}
+.soon p{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-family:Fraunces,serif;font-size:clamp(1.2rem,4vw,1.8rem);margin:0;text-align:center;padding:10px}
+.map{position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;margin-top:20px;background:#ddd}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:99px;background:var(--g);color:#fff;text-decoration:none;font-weight:700}
+.btn.wa{background:#25d366}.btn.gold{background:var(--gold);color:var(--gd)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.two{display:grid;gap:40px}
+@media(min-width:860px){.two{grid-template-columns:1fr 1fr}}
+footer{background:var(--gd);color:#cdbf9f;text-align:center;padding:40px 20px 120px;font-size:.9rem}
+footer img{width:70px;height:70px;border-radius:50%;margin:0 auto 10px;border:2px solid var(--gold)}
+
+/* bottom nav */
+#nav{position:fixed;z-index:20;left:50%;bottom:max(12px,env(safe-area-inset-bottom));translate:-50% 0;display:flex;gap:2px;background:#0b2c20f0;backdrop-filter:blur(10px);border-radius:99px;padding:6px;box-shadow:0 10px 30px #0006;border:1px solid #d4a64055}
+#nav a{display:flex;flex-direction:column;align-items:center;gap:1px;text-decoration:none;color:#e9dfc8;font-size:.68rem;padding:6px 11px;border-radius:99px;min-width:56px}
+#nav a.on{background:var(--gold);color:var(--gd)}
+#nav svg{width:20px;height:20px;fill:currentColor}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:#000e;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:80vh;border-radius:8px}
+#lb p{color:#fff;margin:10px 0 0}
+#lb button{position:absolute;top:50%;width:48px;height:48px;border-radius:50%;border:0;background:#fff3;color:#fff;font-size:1.4rem;cursor:pointer}
+#lb .pv{left:10px}#lb .nx{right:10px}#lb .x{top:16px;right:16px}
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<header>
-  <img src="img/logo.jpg" alt="School logo">
-  <h1 id="name"></h1>
-  <p class="tag" id="tagline"></p>
-  <p class="place" id="place"></p>
+<div id="bar"><img src="img/logo.jpg" alt=""><b id="barName"></b></div>
+
+<header class="hero" id="home">
+  <div class="bg" id="heroBg"></div>
+  <div class="hero-in">
+    <div class="logo"><img src="img/logo.jpg" alt="School logo"></div>
+    <div class="big75" id="c75">75</div>
+    <div class="yrs">1951 · 2026</div>
+    <h1 id="name"></h1>
+    <div class="hi" id="hindi"></div>
+    <div class="place" id="place"></div>
+  </div>
+  <div class="cue" aria-hidden="true"></div>
 </header>
-<nav>
-  <a href="#about">About</a><a href="#history">History</a><a href="#photos">Photos</a>
-  <a href="#video">Video</a><a href="#location">Location</a><a href="#contact" class="wa">Contact</a>
+
+<div class="wrap"><div class="notice rv" id="notice"></div></div>
+
+<section class="band intro" id="about"><div class="wrap">
+  <div class="kick rv">Our school</div>
+  <h2 class="rv d1">Seventy-five years of learning in the tea garden</h2>
+  <p class="lead rv d2" id="intro" style="margin-top:16px"></p>
+  <div class="stats rv d3" id="stats"></div>
+</div></section>
+
+<section class="band story" id="story"><div class="wrap">
+  <div class="kick rv">How it began</div>
+  <h2 class="rv d1">The story of our school</h2>
+  <p class="lead rv d2" style="margin-top:12px">From a village meeting in 1949 to a school that has taught generations.</p>
+  <div id="chapters"></div>
+</div></section>
+
+<section class="band" id="founders"><div class="wrap">
+  <div class="kick rv">With gratitude</div>
+  <h2 class="rv d1">The founders</h2>
+  <div class="duo" id="duo"></div>
+  <h3 class="sub rv">Founder members</h3>
+  <div class="trio" id="trio"></div>
+  <h3 class="sub rv">The first teachers, 1951</h3>
+  <div class="teach rv" id="teach"></div>
+  <h3 class="sub rv">They also helped build it</h3>
+  <div class="names rv" id="names"></div>
+</div></section>
+
+<section class="band today" id="photos"><div class="wrap">
+  <div class="kick rv">Then and now</div>
+  <div style="display:flex;align-items:end;justify-content:space-between;gap:12px">
+    <h2 class="rv d1">The school today</h2>
+    <div class="arrows"><button aria-label="Previous" onclick="slide(-1)">‹</button><button aria-label="Next" onclick="slide(1)">›</button></div>
+  </div>
+  <p class="lead rv d2" id="todayText" style="margin-top:12px"></p>
+  <div class="swipe" id="swipe"></div>
+  <h3 class="sub rv">Old memories</h3>
+  <div class="olds" id="olds"></div>
+</div></section>
+
+<section class="band mem" id="memory"><div class="wrap">
+  <div class="flame"></div>
+  <h2 class="rv">In loving memory</h2>
+  <p class="rv d1" style="opacity:.8;margin-top:10px">Teachers who served this school with all their hearts.</p>
+  <div class="memlist" id="memlist"></div>
+</div></section>
+
+<section class="band" id="visit"><div class="wrap two">
+  <div>
+    <div class="kick rv">Watch</div>
+    <h2 class="rv d1">The jubilee film</h2>
+    <div id="vbox" class="rv d2"></div>
+  </div>
+  <div>
+    <div class="kick rv">Visit us</div>
+    <h2 class="rv d1">Find the school</h2>
+    <div class="map rv d2" id="mapbox"></div>
+    <div class="btns" id="cbox"></div>
+  </div>
+</div></section>
+
+<footer><img src="img/logo.jpg" alt=""><div id="foot"></div></footer>
+
+<nav id="nav">
+  <a href="#home" class="on"><svg viewBox="0 0 24 24"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3z"/></svg>Home</a>
+  <a href="#story"><svg viewBox="0 0 24 24"><path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zm16 0h-4a3 3 0 0 0-1 .2V20a2 2 0 0 1 2-2h3z"/></svg>Story</a>
+  <a href="#founders"><svg viewBox="0 0 24 24"><path d="M8 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3.3 2.7-6 6-6s6 2.7 6 6zm13 0c0-1.9-.6-3.6-1.7-5 .6-.2 1.1-.2 1.7-.2 2.8 0 5 2.3 5 5.2z"/></svg>Founders</a>
+  <a href="#photos"><svg viewBox="0 0 24 24"><path d="M4 5h3l2-2h6l2 2h3a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm8 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/></svg>Photos</a>
+  <a href="#visit"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Visit</a>
 </nav>
-<main>
-  <section class="notice" id="notice"></section>
-  <section id="about"><h2>About</h2><p id="aboutText"></p></section>
-  <section id="history"><h2>History</h2><ul class="tl" id="tl"></ul><figure><img id="fimg" alt="Founders"><figcaption id="fcap"></figcaption></figure></section>
-  <section id="photos"><h2>Photos</h2><h3>Today</h3><div class="grid" id="gToday"></div><h3>Old memories</h3><div class="grid" id="gOld"></div></section>
-  <section id="video"><h2>Jubilee Film</h2><div id="vbox"></div></section>
-  <section id="location"><h2>Location</h2><div class="map" id="mapbox"></div><a class="btn" id="mapbtn" target="_blank" rel="noopener">Open in Google Maps</a></section>
-  <section id="contact"><h2>Contact</h2><div id="cbox"></div></section>
-</main>
-<footer id="credit"></footer>
-<div id="lb" onclick="this.style.display='none'"><img alt=""><p></p></div>
+
+<div id="lb"><button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous">‹</button><img alt=""><p></p><button class="nx" aria-label="Next">›</button></div>
+
 <script src="data.js"></script>
 <script>
-const $=id=>document.getElementById(id), S=SITE, esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-$('name').textContent=S.name;$('tagline').textContent=S.tagline;$('place').textContent=S.place;
-if(S.notice.show){$('notice').innerHTML='<b>'+esc(S.notice.title)+'</b>'+esc(S.notice.text)}else $('notice').remove();
-$('aboutText').textContent=S.about;
-$('tl').innerHTML=S.history.map(h=>'<li><span>'+esc(h[0])+'</span><div>'+esc(h[1])+'</div></li>').join('');
-$('fimg').src=S.founders.photo;$('fcap').textContent=S.founders.caption;
-const grid=(id,a)=>$(id).innerHTML=a.map(p=>'<img loading="lazy" src="'+esc(p[0])+'" alt="'+esc(p[1])+'" data-c="'+esc(p[1])+'">').join('');
-grid('gToday',S.photosToday);grid('gOld',S.photosOld);
-document.querySelectorAll('.grid img').forEach(i=>i.onclick=()=>{const l=$('lb');l.querySelector('img').src=i.src;l.querySelector('p').textContent=i.dataset.c;l.style.display='flex'});
+{
+const S=SITE,$=id=>document.getElementById(id),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('name').textContent=S.name;$('hindi').textContent=S.hindi;$('place').textContent=S.place;$('barName').innerHTML=esc(S.name)+'<small>'+esc(S.since)+' · 75 years</small>';
+$('heroBg').style.backgroundImage='url("'+S.heroImage+'")';
+
+// notice + countdown
+const N=S.notice;
+if(N.show){
+  $('notice').innerHTML='<span class="tag">Latest notice</span><h3>'+esc(N.title)+'</h3><p>'+esc(N.text)+'</p><div class="cd" id="cd"></div>';
+  const t0=new Date(N.eventDate).getTime();
+  const tick=()=>{let d=t0-Date.now();if(isNaN(d)||d<=0){$('cd').innerHTML=d>-864e5?'<div style="padding:8px 16px"><b>Today!</b></div>':'';return}
+    const u=[[Math.floor(d/864e5),'Days'],[Math.floor(d/36e5)%24,'Hours'],[Math.floor(d/6e4)%60,'Min'],[Math.floor(d/1e3)%60,'Sec']];
+    $('cd').innerHTML=u.map(x=>'<div><b>'+x[0]+'</b><small>'+x[1]+'</small></div>').join('')};
+  tick();setInterval(tick,1000);
+}else $('notice').remove();
+
+$('intro').textContent=S.intro;
+$('stats').innerHTML=S.stats.map(s=>'<div><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>').join('');
+$('chapters').innerHTML=S.story.map((c,i)=>'<article class="chap rv"><div class="pic"><img loading="lazy" src="'+esc(c[3])+'" alt="'+esc(c[1])+'"><span class="num">Chapter '+(i+1)+'</span></div><div class="card"><div class="yr">'+esc(c[0])+'</div><h3>'+esc(c[1])+'</h3><p>'+esc(c[2])+'</p></div></article>').join('');
+const pol=(img,b,s)=>'<div class="pol rv"><img loading="lazy" src="'+esc(img)+'" alt="'+esc(b)+'"><b>'+esc(b)+'</b>'+(s?'<span>'+esc(s)+'</span>':'')+'</div>';
+$('duo').innerHTML=S.founders.map(f=>pol(f[2],f[0],f[1])).join('');
+$('trio').innerHTML=S.founderMembers.map(f=>pol(f[1],f[0],'')).join('');
+$('teach').innerHTML=S.firstTeachers.map(t=>'<div><b>'+esc(t[0])+'</b><span>'+esc(t[1])+'</span></div>').join('');
+$('names').innerHTML=S.supporters.map(n=>'<span>Late '+esc(n)+'</span>').join('');
+$('todayText').textContent=S.today;
+
+// photos + lightbox
+const all=[...S.photosToday,...S.photosOld];
+$('swipe').innerHTML=S.photosToday.map((p,i)=>'<figure data-i="'+i+'"><img loading="lazy" src="'+esc(p[0])+'" alt="'+esc(p[1])+'"><figcaption>'+esc(p[1])+'</figcaption></figure>').join('');
+$('olds').innerHTML=S.photosOld.map((p,i)=>'<img class="rv" loading="lazy" data-i="'+(i+S.photosToday.length)+'" src="'+esc(p[0])+'" alt="'+esc(p[1])+'">').join('');
+window.slide=d=>{const w=$('swipe');w.scrollBy({left:d*w.firstElementChild.offsetWidth+d*12,behavior:'smooth'})};
+const lb=$('lb');let cur=0;
+const show=i=>{cur=(i+all.length)%all.length;lb.querySelector('img').src=all[cur][0];lb.querySelector('p').textContent=all[cur][1];lb.classList.add('on')};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t)show(+t.dataset.i)});
+lb.querySelector('.x').onclick=()=>lb.classList.remove('on');
+lb.querySelector('.pv').onclick=e=>{e.stopPropagation();show(cur-1)};
+lb.querySelector('.nx').onclick=e=>{e.stopPropagation();show(cur+1)};
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+let sx=0;lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1))});
+
+$('memlist').innerHTML=S.inMemory.map((m,i)=>'<div class="rv d'+(i%3+1)+'"><b>'+esc(m[0])+'</b><span>'+esc(m[1])+'</span></div>').join('');
+
+// video, map, contact
 const yt=(S.videoYouTube.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/)||[])[1];
-$('vbox').innerHTML=yt?'<div class="vid"><iframe src="https://www.youtube.com/embed/'+yt+'" allowfullscreen loading="lazy"></iframe></div>':'<p class="mut">The 75 years film is coming soon.</p>';
-const q=encodeURIComponent(S.mapSearch);
-$('mapbox').innerHTML='<iframe loading="lazy" src="https://maps.google.com/maps?q='+q+'&output=embed"></iframe>';
-$('mapbtn').href=S.mapLink||'https://www.google.com/maps/search/?api=1&query='+q;
-let c='';
-if(S.whatsapp)c+='<a class="btn wa" href="https://wa.me/'+esc(S.whatsapp)+'">WhatsApp</a>';
-if(S.phone)c+='<a class="btn" href="tel:+'+esc(S.phone)+'">Call</a>';
+$('vbox').innerHTML=yt?'<div class="vid"><iframe src="https://www.youtube.com/embed/'+yt+'" allowfullscreen loading="lazy" title="Jubilee film"></iframe></div>':'<div class="soon"><img loading="lazy" src="img/story/s13_bigger_school.jpg" alt=""><p>Our 75 years film<br>is coming soon</p></div>';
+const q=encodeURIComponent(S.mapSearch),mapUrl=S.mapLink||'https://www.google.com/maps/search/?api=1&query='+q;
+$('mapbox').innerHTML='<iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q='+q+'&output=embed"></iframe>';
+const ico={map:'<svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/></svg>',wa:'<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.8-4.2-.1-.2-1.2-1.5-1.2-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.1z"/></svg>',ph:'<svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>'};
+let c='<a class="btn gold" href="'+esc(mapUrl)+'" target="_blank" rel="noopener">'+ico.map+'Directions</a>';
+if(S.whatsapp)c+='<a class="btn wa" href="https://wa.me/'+esc(S.whatsapp)+'">'+ico.wa+'WhatsApp</a>';
+if(S.phone)c+='<a class="btn" href="tel:+'+esc(S.phone)+'">'+ico.ph+'Call</a>';
 if(S.email)c+='<a class="btn" href="mailto:'+esc(S.email)+'">Email</a>';
-$('cbox').innerHTML='<p>'+esc(S.name)+'<br>'+esc(S.place)+'</p>'+(c||'<p class="mut">Contact number coming soon.</p>');
-$('credit').textContent='© '+new Date().getFullYear()+' '+S.name+' · '+S.credit;
+$('cbox').innerHTML=c;
+$('foot').innerHTML='<b style="font-family:Fraunces,serif;color:#fff;font-size:1.1rem">'+esc(S.name)+'</b><br>'+esc(S.place)+'<br><br>'+esc(S.credit);
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// count-up 75
+const c75=$('c75');let n=0;const up=setInterval(()=>{n+=3;if(n>=75){n=75;clearInterval(up)}c75.textContent=n},28);
+
+// top bar + nav highlight
+const bar=$('bar'),links=[...document.querySelectorAll('#nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const onScroll=()=>{bar.classList.toggle('on',scrollY>innerHeight*.7);let k=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.4)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+}
 </script>
 </body>
 </html>

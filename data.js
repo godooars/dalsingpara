@@ -1,41 +1,77 @@
 // ============================================================
 //  EDIT THIS FILE TO UPDATE THE PAGE. One line = one change.
 //  Keep the quotes " " and the comma at the end of each line.
-//  Anything in [square brackets] is still missing: fill it in.
 // ============================================================
 const SITE = {
   name: "Dalsingpara T.G. Primary School",
-  tagline: "75 years of learning · 1951–2026",
+  hindi: "75 वर्षों की ज्ञान यात्रा",
+  since: "Estd. 1951",
   place: "Dalsingpara Tea Garden, Kalchini, Alipurduar, West Bengal 735208",
+  heroImage: "img/story/s04_garden_life.jpg",
 
-  // LATEST NOTICE (shows at the top). Set show: false to hide it.
+  // LATEST NOTICE (top of page). show: false hides it.
+  // eventDate drives the live countdown (Indian time).
   notice: {
     show: true,
     title: "Platinum Jubilee Celebration",
-    text: "Saturday, 12 December 2026, 10 AM. Everyone is welcome.",
+    text: "Saturday, 12 December 2026 · 10 AM. Everyone is welcome.",
+    eventDate: "2026-12-12T10:00:00+05:30",
   },
 
-  about:
-    "A government primary school in Dalsingpara Tea Garden. It began in 1949 when village elders came together to give their children an education, and it was approved as a government primary school in 1951. Today the head teacher is Shri Rajesh Jha, with four assistant teachers.",
+  intro:
+    "In 1949 a tea-garden village with no school decided its children deserved one. Elders met, a teacher was found far away in Shillong, and villagers built the first classroom with their own hands. Seventy-five years later the school still stands, and the story belongs to everyone who learned here.",
 
-  // HISTORY: add, remove or edit lines. Format: ["year", "what happened"],
-  history: [
-    ["1949", "Elders of Dalsingpara and Chhetri Line meet to start a school. Harka Singh Limbu (Ekhaten Limbu) brings teacher Motilal Tamang from Shillong. Classes begin in a shelter built by the villagers."],
-    ["1951", "The District Primary School Board approves Dalsingpara T.G. Primary School."],
-    ["1958", "Motilal Tamang founds Sree Ganesh School on the same premises, today Sree Ganesh High School."],
-    ["1996", "On 13 November the school moves to the Dalsingpara Durga Mandap ground."],
-    ["2026", "75 years of the school: the Platinum Jubilee."],
+  stats: [
+    ["1949", "First lessons"],
+    ["1951", "Govt. approval"],
+    ["75", "Years of learning"],
   ],
 
-  founders: {
-    photo: "img/founders.jpg",
-    caption: "Founders: Harka Singh Limbu (Ekhaten Limbu) and Motilal Tamang",
-  },
+  // THE STORY: chapters shown with paintings. [year, title, text, image]
+  story: [
+    ["1946", "Coming home", "After the Second World War, soldiers from these hills came home. Among them were two friends who would one day build a school: Harka Singh Limbu of Dalsingpara and Motilal Tamang of Shillong.", "img/story/s03_homecoming.jpg"],
+    ["1949", "A village without a school", "Life in Dalsingpara revolved around the tea bushes. There was no school, and almost nobody could read or write.", "img/story/s05_village.jpg"],
+    ["1949", "The elders meet", "The elders of Dalsingpara and Chhetri Line met to open a centre of learning. The first need was a good teacher. Harka Singh Limbu said he knew one, an old friend in Shillong, and offered to bring him.", "img/story/s06_elders_meet.jpg"],
+    ["1949", "The journey to Shillong", "Harka Singh Limbu travelled to Shillong and met Motilal Tamang, who had passed his Matriculation in First Division in 1938. Motilal did not refuse.", "img/story/s09_shillong.jpg"],
+    ["1949", "The teacher arrives", "Three days later Motilal Tamang arrived with his wife, their 2-year-old daughter and 3-month-old son. He never went back. Dalsingpara became his home for life.", "img/story/s10_teacher_arrives.jpg"],
+    ["1949", "Built by the village", "The villagers gathered thatch, posts and bamboo and built a small shelter. Teaching began there.", "img/story/s11_building.jpg"],
+    ["1949", "First lessons", "Children sat on the floor and learned their first letters. Slowly the number of students grew.", "img/story/s12_first_lessons.jpg"],
+    ["1951", "A real school", "The Tea Garden Management built a bigger building and took care of the teachers. In 1951 the District Primary School Board approved Dalsingpara T.G. Primary School, and its four teachers became government teachers.", "img/story/s13_bigger_school.jpg"],
+    ["1953–74", "Football, music and plays", "Motilal trained the young in football, sports and music, and taught discipline and good manners. With no electricity and no microphone, he wrote and staged plays such as Sarala (1953), Punarmilan (1955), Sangram (1956), Aadhunik Ramayan (1959), Kartavya (1961) and Chance (1974).", "img/story/s15_lantern_play.jpg"],
+    ["1958", "Sree Ganesh School", "Motilal Tamang founded Sree Ganesh School on the same premises, backed by the people of the garden. Today it is Sree Ganesh High School.", "img/story/s14_football.jpg"],
+    ["1980", "A father's place, a son's duty", "Motilal Tamang passed away on 20 June 1980. In 1981 his son Dawa Moktan (Tamang) took his place as teacher and served the school for 36 years.", "img/story/s17_empty_chair.jpg"],
+    ["1996", "A new ground", "On 13 November 1996 the school moved to the Dalsingpara Durga Mandap ground, with help from the Tea Garden Management, the traders' committee and the Ganesh Vidyalaya Committee.", "img/story/s16_school_move.jpg"],
+  ],
 
-  // PHOTOS: file name + short caption
+  // FOUNDERS: [name, line, photo]
+  founders: [
+    ["Late Harka Singh Limbu", "(Ekhaten Limbu) · Brought the teacher from Shillong", "img/people/harka.jpg"],
+    ["Late Motilal Tamang", "First teacher · 1949–1980", "img/people/motilal.jpg"],
+  ],
+  founderMembers: [
+    ["Late Bada Munshi Sarvajit Rana", "img/people/sarvajit.jpg"],
+    ["Late Chota Munshi Rajman Rana", "img/people/rajman.jpg"],
+    ["Late Dil Bahadur Rana", "img/people/dilbahadur.jpg"],
+  ],
+  supporters: [
+    "Arimardan Rai", "Devilal Chhetri", "Kancha Moktan (Gadi Chaprasi)", "Tarabir Ale",
+    "Ambarsing Rana", "Dutta Sing Sanyasi", "Abhinarayan Pradhan", "Dal Bahadur Sanyasi",
+    "Kancha Giri", "Mahabir Rathi", "Ramashankar Jaiswal", "Raghunath Sharma",
+  ],
+
+  firstTeachers: [
+    ["Late Motilal Tamang", "1951–1980"],
+    ["Late Babulal Oraon", "1951–1974"],
+    ["Late Sushil Bara", "1951–1982"],
+    ["Late N.N. Dutta", "1951–1985"],
+  ],
+
+  today: "Today the head teacher is Shri Rajesh Jha, with four assistant teachers. Children get free books, uniforms and a daily mid-day meal.",
+
+  // PHOTOS: [file, caption]
   photosToday: [
-    ["img/school.jpg", "The school today"],
     ["img/today1.jpg", "Students on the school ground"],
+    ["img/school.jpg", "The school today"],
     ["img/today2.jpg", "Classrooms"],
     ["img/today3.jpg", "Classrooms"],
     ["img/today4.jpg", "School ground"],
@@ -43,24 +79,28 @@ const SITE = {
     ["img/today6.jpg", "School entrance"],
   ],
   photosOld: [
-    ["img/old1.jpg", ""], ["img/old2.jpg", ""], ["img/old3.jpg", ""],
-    ["img/old4.jpg", ""], ["img/old5.jpg", ""], ["img/old6.jpg", ""],
-    ["img/old7.jpg", ""], ["img/old8.jpg", ""], ["img/old9.jpg", ""],
+    ["img/old6.jpg", "Old memories"], ["img/old7.jpg", "Old memories"], ["img/old1.jpg", "Old memories"],
+    ["img/old2.jpg", "Old memories"], ["img/old3.jpg", "Old memories"], ["img/old4.jpg", "Old memories"],
+    ["img/old5.jpg", "Old memories"], ["img/old8.jpg", "Old memories"], ["img/old9.jpg", "Old memories"],
   ],
 
-  // VIDEO: paste the YouTube link here when the jubilee film is uploaded.
-  // Leave "" to show "coming soon".
+  inMemory: [
+    ["Late Indrakumar Lama", "Former student and teacher, 1987–2004"],
+    ["Late Lakshman Sahu", "Teacher, 2006–2023"],
+    ["Late Anubha Dutta", "Teacher for 24 years"],
+  ],
+
+  // VIDEO: paste the YouTube link when the jubilee film is uploaded.
   videoYouTube: "",
 
-  // LOCATION: paste the Google Maps share link of the school here (from the
-  // phone: open Maps, long-press the school, Share, Copy link).
+  // LOCATION: paste the Google Maps share link of the school.
   mapLink: "",
   mapSearch: "Dalsingpara T.G. Primary School, Kalchini, Alipurduar",
 
-  // CONTACT: numbers with country code, digits only, e.g. "919800000000"
-  phone: "",      // [school phone number]
-  whatsapp: "",   // [WhatsApp number]
-  email: "",      // [optional]
+  // CONTACT: digits with country code, e.g. "919800000000"
+  phone: "",
+  whatsapp: "",
+  email: "",
 
-  credit: "Page by goDooars",
+  credit: "Made with love by goDooars",
 };
