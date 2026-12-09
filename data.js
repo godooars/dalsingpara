@@ -1,4 +1,5 @@
 // ============================================================
+//  After editing, also change the v=... number on the data.js line in index.html so phones load the new text.
 //  EDIT THIS FILE TO UPDATE THE PAGE. One line = one change.
 //  Keep the quotes " " and the comma at the end of each line.
 // ============================================================

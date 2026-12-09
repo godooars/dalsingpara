@@ -39,7 +39,7 @@ h2{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;color:var(--g)}
 /* hero */
 .hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;isolation:isolate}
 .hero .bg{position:absolute;inset:-4%;background:center/cover no-repeat;z-index:-2;animation:kb 26s ease-in-out infinite alternate}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 40%,#0b2c2033,#0b2c20cc 70%),linear-gradient(#0b2c2000 40%,#0b2c20 98%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 40%,#0b2c2066,#0b2c2099 75%),linear-gradient(#0b2c2000 40%,#0b2c20 98%)}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-2%,1%)}}
 .hero-in{padding:90px 20px 150px}
 .logo{width:150px;height:150px;margin:0 auto;border-radius:50%;background:#fff;padding:5px;box-shadow:0 0 0 3px var(--gold),0 0 50px #f3d48888;animation:glow 3s ease-in-out infinite alternate}
@@ -256,7 +256,7 @@ footer img{width:70px;height:70px;border-radius:50%;margin:0 auto 10px;border:2p
 
 <div id="lb"><button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous">‹</button><img alt=""><p></p><button class="nx" aria-label="Next">›</button></div>
 
-<script src="data.js"></script>
+<script src="data.js?v=20261209b"></script>
 <script>
 {
 const S=SITE,$=id=>document.getElementById(id),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
