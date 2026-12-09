@@ -8,7 +8,7 @@ const SITE = {
   hindi: "75 वर्षों की ज्ञान यात्रा",
   since: "Estd. 1951",
   place: "Dalsingpara Tea Garden, Kalchini, Alipurduar, West Bengal 735208",
-  heroImage: "img/story/s04_garden_life.jpg",
+  heroImage: "img/book/hero.jpg",
 
   // LATEST NOTICE (top of page). show: false hides it.
   // eventDate drives the live countdown (Indian time).
@@ -30,21 +30,26 @@ const SITE = {
 
   // THE STORY: chapters shown with paintings. [year, title, text, image]
   story: [
-    ["1946", "Coming home", "After the Second World War, soldiers from these hills came home. Among them were two friends who would one day build a school: Harka Singh Limbu of Dalsingpara and Motilal Tamang of Shillong.", "img/story/s03_homecoming.jpg"],
-    ["1949", "A village without a school", "Life in Dalsingpara revolved around the tea bushes. There was no school, and almost nobody could read or write.", "img/story/s05_village.jpg"],
-    ["1949", "The elders meet", "The elders of Dalsingpara and Chhetri Line met to open a centre of learning. The first need was a good teacher. Harka Singh Limbu said he knew one, an old friend in Shillong, and offered to bring him.", "img/story/s06_elders_meet.jpg"],
-    ["1949", "The journey to Shillong", "Harka Singh Limbu travelled to Shillong and met Motilal Tamang, who had passed his Matriculation in First Division in 1938. Motilal did not refuse.", "img/story/s09_shillong.jpg"],
-    ["1949", "The teacher arrives", "Three days later Motilal Tamang arrived with his wife, their 2-year-old daughter and 3-month-old son. He never went back. Dalsingpara became his home for life.", "img/story/s10_teacher_arrives.jpg"],
-    ["1949", "Built by the village", "The villagers gathered thatch, posts and bamboo and built a small shelter. Teaching began there.", "img/story/s11_building.jpg"],
-    ["1949", "First lessons", "Children sat on the floor and learned their first letters. Slowly the number of students grew.", "img/story/s12_first_lessons.jpg"],
-    ["1951", "A real school", "The Tea Garden Management built a bigger building and took care of the teachers. In 1951 the District Primary School Board approved Dalsingpara T.G. Primary School, and its four teachers became government teachers.", "img/story/s13_bigger_school.jpg"],
-    ["1953–74", "Football, music and plays", "Motilal trained the young in football, sports and music, and taught discipline and good manners. With no electricity and no microphone, he wrote and staged plays such as Sarala (1953), Punarmilan (1955), Sangram (1956), Aadhunik Ramayan (1959), Kartavya (1961) and Chance (1974).", "img/story/s15_lantern_play.jpg"],
-    ["1958", "Sree Ganesh School", "Motilal Tamang founded Sree Ganesh School on the same premises, backed by the people of the garden. Today it is Sree Ganesh High School.", "img/story/s14_football.jpg"],
-    ["1980", "A father's place, a son's duty", "Motilal Tamang passed away on 20 June 1980. In 1981 his son Dawa Moktan (Tamang) took his place as teacher and served the school for 36 years.", "img/story/s17_empty_chair.jpg"],
-    ["1996", "A new ground", "On 13 November 1996 the school moved to the Dalsingpara Durga Mandap ground, with help from the Tea Garden Management, the traders' committee and the Ganesh Vidyalaya Committee.", "img/story/s16_school_move.jpg"],
+    ["1939–45", "Far from home", "During the Second World War, young men from these hills served far from home. Two of them were friends: Harka Singh Limbu and Motilal Tamang.", "img/book/01_war.jpg"],
+    ["1946", "Coming home", "When the war ended they came back to the hills. Motilal returned to Shillong. Harka Singh Limbu lived in Dalsingpara.", "img/book/03_home.jpg"],
+    ["1949", "A village without a school", "Life in Dalsingpara revolved around the tea bushes. There was no school, and almost nobody could read or write.", "img/book/04_village.jpg"],
+    ["1949", "The elders meet", "The elders of Dalsingpara and Chhetri Line met to open a centre of learning. The first need was a good teacher. Harka Singh Limbu said he knew one, an old friend in Shillong, and offered to bring him.", "img/book/05_elders.jpg"],
+    ["1949", "The journey to Shillong", "With the village's blessing, Harka Singh Limbu set out and travelled to Shillong by bus.", "img/book/07_bus.jpg"],
+    ["1949", "Two friends meet again", "In Shillong he met Motilal Tamang, who had passed his Matriculation in First Division in 1938. Motilal did not refuse.", "img/book/08_shillong.jpg"],
+    ["1949", "The teacher arrives", "Three days later Motilal Tamang arrived with his wife, their 2-year-old daughter and 3-month-old son. He never went back. Dalsingpara became his home for life.", "img/book/09_arrival.jpg"],
+    ["1949", "Built by the village", "The villagers gathered thatch, posts and bamboo and built a small shelter with their own hands.", "img/book/11_build.jpg"],
+    ["1949", "First lessons", "Children sat on mats and learned their first letters. Slowly the number of students grew.", "img/book/10_lessons.jpg"],
+    ["1951", "A real school", "The Tea Garden Management built a bigger building and took care of the teachers. In 1951 the District Primary School Board approved Dalsingpara T.G. Primary School, and its four teachers became government teachers.", "img/book/12_school.jpg"],
+    ["1953–74", "Lanterns, music and plays", "With no electricity and no microphone, Motilal wrote and staged plays such as Sarala (1953), Punarmilan (1955), Sangram (1956), Aadhunik Ramayan (1959), Kartavya (1961) and Chance (1974).", "img/book/13_play.jpg"],
+    ["1958", "Sree Ganesh School", "Motilal Tamang founded Sree Ganesh School on the same premises, and trained the young in football, sports, discipline and good manners. Today it is Sree Ganesh High School.", "img/book/14_football.jpg"],
+    ["1980", "A father's place, a son's duty", "Motilal Tamang passed away on 20 June 1980. In 1981 his son Dawa Moktan (Tamang) took his place as teacher and served the school for 36 years.", "img/book/15_chair.jpg"],
+    ["1996", "A new ground", "On 13 November 1996 the school moved to the Dalsingpara Durga Mandap ground, with help from the Tea Garden Management, the traders' committee and the Ganesh Vidyalaya Committee.", "img/book/16_move.jpg"],
   ],
 
   // FOUNDERS: [name, line, photo]
+  // Painting of the two founders made for the film
+  foundersPainting: "img/book/chars.jpg",
+
   founders: [
     ["Late Harka Singh Limbu", "(Ekhaten Limbu) · Brought the teacher from Shillong", "img/people/harka.jpg"],
     ["Late Motilal Tamang", "First teacher · 1949–1980", "img/people/motilal.jpg"],
