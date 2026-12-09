@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dalsingpara T.G. Primary School</title>
+<meta name="claude:search" content="A mobile information page for a village primary school, reached by scanning a QR code. Visitors read a notice, a short history timeline, view photo galleries, the school film, a map and contact buttons. Green and gold school-crest style with sticky section buttons.">
+<meta name="description" content="Dalsingpara T.G. Primary School, Kalchini, Alipurduar. About, history, photos, location and contact.">
+<link rel="icon" href="img/logo.jpg">
+<style>
+:root{--g:#1f5132;--gd:#163c25;--gold:#c99a2e;--cream:#fbf7ee;--ink:#22261f;--mut:#5d6458}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+header{background:linear-gradient(160deg,var(--g),var(--gd));color:#fff;text-align:center;padding:26px 16px 22px}
+header img{width:112px;height:112px;border-radius:50%;background:#fff;border:3px solid var(--gold);object-fit:cover}
+h1{font-size:1.45rem;margin:12px 0 2px;line-height:1.25}
+.tag{color:#f1dca4;font-size:.95rem;margin:0}
+.place{font-size:.82rem;opacity:.85;margin:6px 0 0}
+nav{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 6px #0002;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:8px}
+nav a{display:block;text-align:center;padding:10px 4px;border-radius:10px;background:#eef3ec;color:var(--g);font-weight:600;font-size:.9rem;text-decoration:none}
+nav a.wa{background:#25d366;color:#fff}
+main{max-width:720px;margin:0 auto;padding:6px 14px 30px}
+section{background:#fff;border-radius:14px;padding:16px;margin:14px 0;box-shadow:0 1px 3px #0001;scroll-margin-top:120px}
+h2{font-size:1.15rem;color:var(--g);margin:0 0 10px;border-left:4px solid var(--gold);padding-left:8px}
+h3{font-size:.95rem;margin:16px 0 8px;color:var(--mut)}
+.notice{background:#fff6dc;border:2px solid var(--gold)}
+.notice b{display:block;font-size:1.05rem;color:#7a5a10}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid #eee}
+.tl li:last-child{border:0}
+.tl span{flex:0 0 52px;font-weight:700;color:var(--g)}
+figure{margin:12px 0 0}
+figure img{width:100%;border-radius:10px}
+figcaption{font-size:.85rem;color:var(--mut);margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;cursor:pointer}
+.vid{position:relative;padding-top:56.25%}
+.vid iframe,.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:10px}
+.map{position:relative;padding-top:70%}
+.btn{display:inline-block;margin:10px 8px 0 0;padding:10px 16px;border-radius:10px;background:var(--g);color:#fff;text-decoration:none;font-weight:600}
+.btn.wa{background:#25d366}
+.mut{color:var(--mut);font-size:.9rem}
+footer{text-align:center;color:var(--mut);font-size:.8rem;padding:10px 0 30px}
+#lb{position:fixed;inset:0;background:#000e;display:none;align-items:center;justify-content:center;z-index:9;flex-direction:column;padding:12px}
+#lb img{max-width:100%;max-height:85vh;border-radius:6px}
+#lb p{color:#fff;font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/logo.jpg" alt="School logo">
+  <h1 id="name"></h1>
+  <p class="tag" id="tagline"></p>
+  <p class="place" id="place"></p>
+</header>
+<nav>
+  <a href="#about">About</a><a href="#history">History</a><a href="#photos">Photos</a>
+  <a href="#video">Video</a><a href="#location">Location</a><a href="#contact" class="wa">Contact</a>
+</nav>
+<main>
+  <section class="notice" id="notice"></section>
+  <section id="about"><h2>About</h2><p id="aboutText"></p></section>
+  <section id="history"><h2>History</h2><ul class="tl" id="tl"></ul><figure><img id="fimg" alt="Founders"><figcaption id="fcap"></figcaption></figure></section>
+  <section id="photos"><h2>Photos</h2><h3>Today</h3><div class="grid" id="gToday"></div><h3>Old memories</h3><div class="grid" id="gOld"></div></section>
+  <section id="video"><h2>Jubilee Film</h2><div id="vbox"></div></section>
+  <section id="location"><h2>Location</h2><div class="map" id="mapbox"></div><a class="btn" id="mapbtn" target="_blank" rel="noopener">Open in Google Maps</a></section>
+  <section id="contact"><h2>Contact</h2><div id="cbox"></div></section>
+</main>
+<footer id="credit"></footer>
+<div id="lb" onclick="this.style.display='none'"><img alt=""><p></p></div>
+<script src="data.js"></script>
+<script>
+const $=id=>document.getElementById(id), S=SITE, esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('name').textContent=S.name;$('tagline').textContent=S.tagline;$('place').textContent=S.place;
+if(S.notice.show){$('notice').innerHTML='<b>'+esc(S.notice.title)+'</b>'+esc(S.notice.text)}else $('notice').remove();
+$('aboutText').textContent=S.about;
+$('tl').innerHTML=S.history.map(h=>'<li><span>'+esc(h[0])+'</span><div>'+esc(h[1])+'</div></li>').join('');
+$('fimg').src=S.founders.photo;$('fcap').textContent=S.founders.caption;
+const grid=(id,a)=>$(id).innerHTML=a.map(p=>'<img loading="lazy" src="'+esc(p[0])+'" alt="'+esc(p[1])+'" data-c="'+esc(p[1])+'">').join('');
+grid('gToday',S.photosToday);grid('gOld',S.photosOld);
+document.querySelectorAll('.grid img').forEach(i=>i.onclick=()=>{const l=$('lb');l.querySelector('img').src=i.src;l.querySelector('p').textContent=i.dataset.c;l.style.display='flex'});
+const yt=(S.videoYouTube.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/)||[])[1];
+$('vbox').innerHTML=yt?'<div class="vid"><iframe src="https://www.youtube.com/embed/'+yt+'" allowfullscreen loading="lazy"></iframe></div>':'<p class="mut">The 75 years film is coming soon.</p>';
+const q=encodeURIComponent(S.mapSearch);
+$('mapbox').innerHTML='<iframe loading="lazy" src="https://maps.google.com/maps?q='+q+'&output=embed"></iframe>';
+$('mapbtn').href=S.mapLink||'https://www.google.com/maps/search/?api=1&query='+q;
+let c='';
+if(S.whatsapp)c+='<a class="btn wa" href="https://wa.me/'+esc(S.whatsapp)+'">WhatsApp</a>';
+if(S.phone)c+='<a class="btn" href="tel:+'+esc(S.phone)+'">Call</a>';
+if(S.email)c+='<a class="btn" href="mailto:'+esc(S.email)+'">Email</a>';
+$('cbox').innerHTML='<p>'+esc(S.name)+'<br>'+esc(S.place)+'</p>'+(c||'<p class="mut">Contact number coming soon.</p>');
+$('credit').textContent='© '+new Date().getFullYear()+' '+S.name+' · '+S.credit;
+</script>
+</body>
+</html>
