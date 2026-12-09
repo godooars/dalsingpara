@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0F3B2A">
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;800;900&family=Caveat:wght@700&family=Mukta:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;800;900&family=Caveat:wght@700&family=Mukta:wght@500;700&family=Fraunces:opsz,wght@9..144,900&display=swap" rel="stylesheet">
 <style>
 /* Palette chosen by CET: Kiwi green, Deep forest, Hot pink, with Cream as the light neutral */
 :root{--kiwi:#6CD13A;--forest:#0F3B2A;--pink:#FF3E9D;--cream:#FFF1DC;--white:#FFFDF8;--ink:#0F3B2A;--soft:#3d5c4f;--r:26px}
@@ -160,6 +160,14 @@ h2{font-size:clamp(2.3rem,11vw,3.2rem);text-transform:uppercase}
 .cta.wa{background:var(--kiwi);color:var(--forest)}
 .cta.ph{background:var(--forest);color:var(--kiwi)}
 .addr{font-size:.92rem;color:var(--soft);margin-top:14px}
+.by{position:relative;display:flex;align-items:center;justify-content:center;gap:6px;margin-top:14px;font-weight:800;font-size:.8rem;color:var(--forest)}
+.by img{height:22px;width:auto}
+.by b{font-family:Fraunces,serif;font-weight:900;font-size:1.15rem;margin-left:-2px}
+.brand{display:flex;flex-direction:column;align-items:center;gap:8px;background:var(--forest);color:var(--cream);border-radius:var(--r);margin:14px 12px 0;padding:22px 16px;text-decoration:none}
+.brand small{font-weight:700;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.brand .lock{display:flex;align-items:center;gap:6px}
+.brand img{height:46px;width:auto}
+.brand b{font-family:Fraunces,serif;font-weight:900;font-size:2.3rem;line-height:1;color:var(--cream);letter-spacing:-.02em}
 footer{text-align:center;padding:20px 20px 10px;font-weight:700;font-size:.85rem;color:var(--soft)}
 footer .script{font-size:1.6rem;color:var(--pink);display:block}
 
@@ -190,6 +198,7 @@ footer .script{font-size:1.6rem;color:var(--pink);display:block}
   <div class="hi" id="hindi"></div>
   <div class="stars"><span><b>1949</b> first lessons</span><span><b>1951</b> govt. approved</span></div>
   <div class="heroImg"><img id="heroImg" alt="Dalsingpara village"><div class="sticker"><div>JUBILEE<b>12</b>DEC</div></div></div>
+  <div class="by">Presented by <img src="img/go.png" alt="Go"><b>Dooars</b></div>
 </section>
 
 <section class="sec event rv" id="notice"></section>
@@ -245,6 +254,7 @@ footer .script{font-size:1.6rem;color:var(--pink);display:block}
 </section>
 
 <footer><span class="script">Thank you for 75 years</span><span id="foot"></span></footer>
+<div class="brand"><small id="credit"></small><div class="lock"><img src="img/go.png" alt="Go"><b>Dooars</b></div></div>
 </div>
 
 <nav id="nav">
@@ -257,7 +267,7 @@ footer .script{font-size:1.6rem;color:var(--pink);display:block}
 
 <div id="lb"><button class="x" aria-label="Close">✕</button><img alt=""><p></p><button class="pv" aria-label="Previous">←</button><button class="nx" aria-label="Next">→</button></div>
 
-<script src="data.js?v=20261209d"></script>
+<script src="data.js?v=20261209e"></script>
 <script>
 {
 const S=SITE,$=id=>document.getElementById(id),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -331,7 +341,7 @@ let c='<a class="cta main" href="'+esc(mapUrl)+'" target="_blank" rel="noopener"
 if(S.whatsapp)c+='<a class="cta wa" href="https://wa.me/'+esc(S.whatsapp)+'">'+svg.wa+'WhatsApp us</a>';
 if(S.phone)c+='<a class="cta ph" href="tel:+'+esc(S.phone)+'">'+svg.ph+'Call the school</a>';
 $('cbox').innerHTML=c;
-$('foot').textContent=S.name+' · '+S.credit;
+$('foot').textContent=S.name;$('credit').textContent=S.credit;
 
 // reveal, count-up, nav
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});

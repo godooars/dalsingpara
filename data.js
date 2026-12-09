@@ -105,5 +105,5 @@ const SITE = {
   whatsapp: "",
   email: "",
 
-  credit: "Made with love by goDooars",
+  credit: "Made with love by",  // shown above the GoDooars logo
 };
