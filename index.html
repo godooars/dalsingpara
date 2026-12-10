@@ -200,6 +200,10 @@ footer .script{font-size:1.6rem;color:var(--pink);display:block}
 .shb .t2{font-size:1.7rem;font-weight:900;text-transform:uppercase;line-height:1;margin-bottom:10px}
 .shb .gal{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .shb .gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;cursor:zoom-in}
+.lang{display:flex;background:#0f3b2a14;border-radius:99px;padding:4px;margin-bottom:6px}
+.lang button{flex:1;border:0;background:none;padding:10px;border-radius:99px;font:800 .95rem "Inter Tight",Mukta,sans-serif;color:var(--forest);cursor:pointer}
+.lang button.on{background:var(--forest);color:var(--kiwi)}
+.shb.hi{font-family:Mukta,sans-serif;font-size:1.08rem}
 .more{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;border:0;border-radius:99px;background:var(--kiwi);color:var(--forest);font:900 1rem "Inter Tight",sans-serif;cursor:pointer;margin-top:14px}
 .story .more{width:calc(100% - 40px);margin:16px 20px 0}
 .founders .more{background:var(--white);color:var(--pink)}
@@ -297,7 +301,7 @@ footer .script{font-size:1.6rem;color:var(--pink);display:block}
 <div id="sheet"><div class="sh"><header><h3 id="shT"></h3><button aria-label="Close" id="shX">✕</button></header><div class="shb" id="shB"></div></div></div>
 <div id="lb"><button class="x" aria-label="Close">✕</button><img alt=""><p></p><button class="pv" aria-label="Previous">←</button><button class="nx" aria-label="Next">→</button></div>
 
-<script src="data.js?v=20261209f"></script>
+<script src="data.js?v=20261210a"></script>
 <script>
 {
 const S=SITE,$=id=>document.getElementById(id),esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -376,14 +380,15 @@ $('foot').textContent=S.name;$('credit').textContent=S.credit;
 
 // ---------- full-screen pages ----------
 const sh=$('sheet'),shB=$('shB');
-const openSheet=(title,html)=>{$('shT').textContent=title;shB.innerHTML=html;shB.scrollTop=0;sh.classList.add('on');document.body.style.overflow='hidden';if(!history.state||!history.state.sheet)history.pushState({sheet:1},'')};
-const closeSheet=()=>{sh.classList.remove('on');document.body.style.overflow=''};
+const openSheet=(title,html)=>{shB.classList.remove('hi');$('shT').textContent=title;shB.innerHTML=html;shB.scrollTop=0;sh.classList.add('on');document.body.style.overflow='hidden';if(!history.state||!history.state.sheet)history.pushState({sheet:1},'')};
+const closeSheet=()=>{shB.classList.remove('hi');sh.classList.remove('on');document.body.style.overflow=''};
 $('shX').onclick=()=>history.state&&history.state.sheet?history.back():closeSheet();
 sh.addEventListener('click',e=>{if(e.target===sh)$('shX').onclick()});
 addEventListener('popstate',closeSheet);
 const P=t=>'<p>'+esc(t)+'</p>';
 const pages={
-  story:()=>openSheet('Our full story',S.fullStory.map((s,i)=>'<h4><span>'+(i+1)+'</span>'+esc(s[0])+'</h4>'+s[1].map(P).join('')).join('')),
+  story:(lg)=>{lg=lg||'en';const src=lg==='hi'&&S.fullStoryHindi?S.fullStoryHindi:S.fullStory;
+    openSheet(lg==='hi'?'हमारी पूरी कहानी':'Our full story',(S.fullStoryHindi?'<div class="lang"><button data-lg="en"'+(lg==='en'?' class="on"':'')+'>English</button><button data-lg="hi"'+(lg==='hi'?' class="on"':'')+'>हिंदी</button></div>':'')+src.map((s,i)=>'<h4><span>'+(i+1)+'</span>'+esc(s[0])+'</h4>'+s[1].map(P).join('')).join(''));shB.classList.toggle('hi',lg==='hi')},
   founders:()=>openSheet('Our founders',S.founders.map(f=>'<img class="big" src="'+esc(f[2])+'" alt=""><div class="t2">'+esc(f[0])+'</div>'+P((S.founderDetails||{})[f[0]]||f[1])).join('<br>')+
     '<h4>Founder members</h4>'+P(S.founderMembers.map(f=>f[0]).join(', ')+'.')+
     '<h4>The first teachers, 1951</h4>'+S.firstTeachers.map(t=>P(t[0]+' · '+t[1])).join('')+
@@ -395,6 +400,7 @@ const pages={
     '<h4>Head teacher</h4>'+P('Shri Rajesh Jha'))}
 };
 document.addEventListener('click',e=>{
+  const lgb=e.target.closest('[data-lg]');if(lgb){pages.story(lgb.dataset.lg);return}
   const o=e.target.closest('[data-open]');if(o){e.preventDefault();pages[o.dataset.open]();return}
   const c=e.target.closest('[data-ch]');if(c){const x=S.story[+c.dataset.ch];openSheet('Chapter '+(+c.dataset.ch+1),'<img class="big" src="'+esc(x[3])+'" alt=""><span class="yrp">'+esc(x[0])+'</span><div class="t2">'+esc(x[1])+'</div>'+P(x[2])+'<button class="more" data-open="story">Read the full story →</button>');return}
   const f=e.target.closest('[data-f]');if(f){const name=f.dataset.f,fo=S.founders.find(x=>x[0]===name),fm=S.founderMembers.find(x=>x[0]===name);
